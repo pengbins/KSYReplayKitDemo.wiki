@@ -1,1 +1,1 @@
-Welcome to the  <font color=red> KSYReplayKitDemo </font> wiki!
+Welcome to the  <font color="red"> KSYReplayKitDemo </font> wiki!
